@@ -4,6 +4,8 @@ Simulador financeiro com carteira de investimentos fictícia: compare CDB, LCI/L
 
 Projeto de portfólio de **Isaac Mangelli Silva**.
 
+**Ver online:** https://capitalflow-mu.vercel.app (crie uma conta e use a carteira de treino)
+
 > **Aviso:** o dinheiro é fictício e nada aqui é recomendação de investimento. É uma ferramenta de estudo.
 
 ![Painel com as taxas do Banco Central](docs/painel.png)
