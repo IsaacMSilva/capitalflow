@@ -1,0 +1,16 @@
+node_modules/
+dist/
+data/
+*.db
+*.db-shm
+*.db-wal
+# Segredos: .env, .env.local (criado pela Vercel com a senha do banco) etc.
+.env
+.env.*
+!.env.example
+*.log
+coverage/
+.DS_Store
+Thumbs.db
+# Vínculo local com o projeto da Vercel e pacote gerado pelo build
+.vercel/

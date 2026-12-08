@@ -1,0 +1,20 @@
+services:
+  capitalflow:
+    build: .
+    image: capitalflow:latest
+    ports:
+      - "3333:3333"
+    environment:
+      # Origem pela qual o navegador acessa o app (proteção contra CSRF).
+      APP_ORIGINS: ${APP_ORIGINS:-http://localhost:3333}
+      # Em produção com HTTPS deixe "true". Para testar em http://localhost, "false".
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      LOG_LEVEL: ${LOG_LEVEL:-info}
+      # Opcional: Postgres externo. Vazio = banco embutido (PGlite) no volume capitalflow-data.
+      DATABASE_URL: ${DATABASE_URL:-}
+    volumes:
+      - capitalflow-data:/data
+    restart: unless-stopped
+
+volumes:
+  capitalflow-data:

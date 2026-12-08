@@ -1,0 +1,25 @@
+{
+  "name": "capitalflow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simulador financeiro com dados reais do Banco Central e da B3: compare renda fixa, projete juros compostos e treine numa carteira de investimentos com dinheiro fictício.",
+  "license": "MIT",
+  "author": "Isaac Mangelli Silva",
+  "type": "module",
+  "workspaces": [
+    "apps/api",
+    "apps/web"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev:api": "npm run dev -w apps/api",
+    "dev:web": "npm run dev -w apps/web",
+    "build": "npm run build -w apps/web",
+    "start": "npm run start -w apps/api",
+    "test": "npm test -w apps/api",
+    "typecheck": "npm run typecheck -w apps/api && npm run typecheck -w apps/web",
+    "build:vercel": "node scripts/build-vercel.mjs"
+  }
+}
